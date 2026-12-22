@@ -119,9 +119,6 @@ h1 i { color: var(--ink); font-weight: inherit; }
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1.04;
-  object-fit: cover;
-  object-position: center 34%;
   border-radius: .18rem;
 }
 .affiliations { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem clamp(.8rem, 2vw, 2.5rem); padding-block: .85rem; border-bottom: 1px solid var(--rule); }
